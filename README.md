@@ -66,7 +66,7 @@ These files are isolated methods. They do not include automatic routing, persist
 
 Sage Orchestrator is the £59 connected system. It adds automatic method routing, persistent local memory, a knowledge vault, continuity workflows and 14 additional methods. The free skills remain useful on their own, while the connected system is designed to select and carry those methods across ongoing work.
 
-Explore Sage Orchestrator: https://getsage.co.uk/?utm_source=github&utm_medium=repository&utm_campaign=sage_free_skills
+Explore Sage Orchestrator: https://sage.aiskillspack.com/?utm_source=github&utm_medium=repository&utm_campaign=sage_free_skills#plans
 
 ## Licence
 
